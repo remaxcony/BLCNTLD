@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <title>Redirigiendo…</title>
+
+  <!-- Meta refresh como fallback (2 segundos de espera para que el usuario vea el mensaje) -->
+  <meta http-equiv="refresh" content="2;url=https://tour.panoee.net/6900dd47b35a432a68d7ce2d/6900de12b35a43fb21d7ce5f">
+
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <style>
+    body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; 
+           display:flex; align-items:center; justify-content:center; height:100vh; margin:0;
+           background:#f6f7fb; color:#111; }
+    .card { text-align:center; padding:2rem; border-radius:12px; box-shadow:0 6px 20px rgba(0,0,0,0.08); background:#fff; max-width:520px; }
+    a.button { display:inline-block; margin-top:1rem; padding:.6rem 1rem; border-radius:8px; text-decoration:none; border:1px solid #ddd; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Redirigiendo…</h1>
+    <p>Si la redirección no ocurre automáticamente serás llevado a:</p>
+    <p><a href="https://tour.panoee.net/6900dd47b35a432a68d7ce2d/6900de12b35a43fb21d7ce5f" target="_self" rel="noopener">https://tour.panoee.net/6900dd47b35a432a68d7ce2d/6900de12b35a43fb21d7ce5f</a></p>
+    <a class="button" href="https://tour.panoee.net/6900dd47b35a432a68d7ce2d/6900de12b35a43fb21d7ce5f" target="_self" rel="noopener">Ir ahora</a>
+  </div>
+
+  <script>
+    // Redirección inmediata usando replace (no deja entrada en historial)
+    (function () {
+      var destino = "https://tour.panoee.net/6900dd47b35a432a68d7ce2d/6900de12b35a43fb21d7ce5f";
+      try {
+        // Intentar redirigir inmediatamente
+        window.location.replace(destino);
+      } catch (e) {
+        // Si falla, cambiar ubicación normalmente
+        window.location.href = destino;
+      }
+    })();
+  </script>
+</body>
+</html>
